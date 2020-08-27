@@ -11,7 +11,7 @@ A `.binJ` file contains mutliple texts stored in binary and is constructed as fo
 |...|
 
 #### `<prefix>`
-This block probably contains information about the size of the data, but I haven't checked this since it is not needed to change it in order to change the texts. I just checked that this block is necessary. If you do know what this part is for, please let me know by creating an [issue](https://github.com/Ich73/BinJEditor/issues).
+This block probably contains information about the size of the data, but I haven't checked this since it is not needed to change it in order to change the texts. I just checked that this block is necessary. If you do know what this part is for, please let me know by creating an [Issue](https://github.com/Ich73/BinJEditor/issues).
 
 #### `<pointer>`
 This block contains pointers that hold the address of the texts. Each pointer is constructed out of four bytes in little endian encoding. 
