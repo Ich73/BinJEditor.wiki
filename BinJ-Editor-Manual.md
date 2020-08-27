@@ -16,11 +16,11 @@ BinJ Editor can handle three different types of files:
   * `Create Patch...`: Save the current edited texts to a `.patJ` file. This file does not contain any of the original data.
 
 **Edit**
-  * `Decoding Table`: Change the decoding table to use for interpreting the binary data. More information about [Decoding Tables]().
+  * `Decoding Table`: Change the decoding table to use for interpreting the binary data. More information about [Decoding Tables](https://github.com/Ich73/BinJEditor/wiki/Decoding-Tables).
 
 **View**
   * `Hide empty texts`: Some `.binJ` files contain texts with no data. This option can be used to show/hide them.
-  * `Show prefix...`: The prefix is a special part of any `.binJ` file. More information can be found in [Decoding Tables](). This options displays the prefix.
+  * `Show prefix...`: The prefix is a special part of any `.binJ` file. More information can be found in [BinJ Format](https://github.com/Ich73/BinJEditor/wiki/BinJ-Format). This options displays the prefix.
 
 **Tools**
   * `Send via FTP`: You can use [Luma](https://github.com/LumaTeam/Luma3DS) to patch any 3DS game without the need of installing a patched `.cia` file. This option opens a dialog to directly send the current file to the 3DS using FTP. More information about this option can be found [below](#ftp-client).
@@ -40,7 +40,7 @@ You can copy all texts by using `Ctrl+C`, paste texts by using `Ctrl+V`, cut tex
 The rows of the table can be sorted by column by clicking the column headers. Sorting bytes is helpful to sort texts by length.  
 The data can be filtered by entering text into the `Filter` text field.  
   
-_Note:_ You may notice things like `[#0B]` in the text. Those are special values used to include the player's name etc. in texts. It is recommended to always include the same special characters in the translation as found in the original texts. More information on [Special Symbols]().
+_Note:_ You may notice things like `[#0B]` in the text. Those are special values used to include the player's name etc. in texts. It is recommended to always include the same special characters in the translation as found in the original texts. More information on Special Symbols can be found in [Decoding Tables](https://github.com/Ich73/BinJEditor/wiki/Decoding-Tables).
 
 
 # FTP Client
