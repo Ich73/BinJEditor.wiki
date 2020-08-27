@@ -27,7 +27,7 @@ BinJ Editor can handle three different types of files:
 
 **Settings**
   * `Language`: This lets you change the language of the program.
-  * `Separator Token...`: Change the separator token used for reading `.binJ` files. More information can be found in [BinJ Format]().
+  * `Separator Token...`: Change the separator token used for reading `.binJ` files. More information can be found in [BinJ Format](https://github.com/Ich73/BinJEditor/wiki/BinJ-Format).
 
 **Help**
   * `About BinJ Editor...`: Shows an about dialog containing the link to this repository.
