@@ -1,0 +1,60 @@
+# General
+BinJ Editor can handle three different types of files:
+  * `.binJ`: These files contain multiple texts and can be directly read by the 3DS games.
+  * `.savJ`: These are project files used by BinJ Editor. They contain the original texts, the edited texts, the decoding table that is needed to understand the binary data and additional information about the original file.
+  * `.patJ`: These files contina only information about the edited texts and can be used to share translations without distributing the original data.
+
+# Menubar
+![Menubar](https://user-images.githubusercontent.com/44297391/91468747-b5221380-e892-11ea-9f4a-e6f2b3d5bb61.png)
+
+**File**
+  * `Open...`: Open a `.savJ` project file.
+  * `Save...` and `Save As...`: Save the current project to a `.savJ` file.
+  * `Import...`: Read the data from a `.binJ` file.
+  * `Export...`: Save the current project to a `.binJ` file. This saves the edited texts where given, the original texts otherwise.
+  * `Apply Patch...`: Use the data from a `.patJ` or `.binJ` file to override the current edited texts.
+  * `Create Patch...`: Save the current edited texts to a `.patJ` file. This file does not contain any of the original data.
+
+**Edit**
+  * `Decoding Table`: Change the decoding table to use for interpreting the binary data. More information about [Decoding Tables]().
+
+**View**
+  * `Hide empty texts`: Some `.binJ` files contain texts with no data. This option can be used to show/hide them.
+  * `Show prefix...`: The prefix is a special part of any `.binJ` file. More information can be found in [Decoding Tables](). This options displays the prefix.
+
+**Tools**
+  * `Send via FTP`: You can use [Luma](https://github.com/LumaTeam/Luma3DS) to patch any 3DS game without the need of installing a patched `.cia` file. This option opens a dialog to directly send the current file to the 3DS using FTP. More information about this option can be found [below](#ftp-client).
+
+**Settings**
+  * `Language`: This lets you change the language of the program.
+  * `Separator Token...`: Change the separator token used for reading `.binJ` files. More information can be found in [BinJ Format]().
+
+**Help**
+  * `About BinJ Editor...`: Shows an about dialog containing the link to this repository.
+
+# Editing
+![Editing](https://user-images.githubusercontent.com/44297391/91470390-f1567380-e894-11ea-8e6a-8cb9770e5792.png)
+
+You can edit the translation by entering either text into the last column or byte values into the second to last column.  
+You can copy all texts by using `Ctrl+C`, paste texts by using `Ctrl+V`, cut texts by using `Ctrl+X` and clear cells by using `Delete`.  
+The rows of the table can be sorted by column by clicking the column headers. Sorting bytes is helpful to sort texts by length.  
+The data can be filtered by entering text into the `Filter` text field.  
+  
+_Note:_ You may notice things like `[#0B]` in the text. Those are special values used to include the player's name etc. in texts. It is recommended to always include the same special characters in the translation as found in the original texts. More information on [Special Symbols]().
+
+
+# FTP Client
+![FTP Client](https://user-images.githubusercontent.com/44297391/91468919-f74b5500-e892-11ea-8c2d-5d046eb6ac81.png)
+
+You can use [Luma](https://github.com/LumaTeam/Luma3DS) to patch any 3DS game without the need of installing a patched `.cia` file. This option opens a dialog to directly send the current file to the 3DS using FTP. For this to work your 3DS needs a FTP Server application, for example [FTPD](https://github.com/mtheall/), and your 3DS and your PC need to be connected to the same network.  
+  
+You have to specify the following settings:
+  * `3DS IP`: The local IP address of your 3DS. FTPD displays it on the top screen (e.g. **[192.168.1.1]**:5000).
+  * `Port`: The port the FTP Server is listening. FTPD displays it on the top screen (e.g. [192.168.1.1]:**5000**).
+  * `User`: The registered username. In FTPD you can configure this in the settings by opening the Menu (Y) and selecting Settings.
+  * `Password`: The registered password. This value can be configured the same way as the username can.
+  * `Title ID`: The ID of the game you want to patch.
+  * `Directory`: The directory where the file you want to send is located inside the RomFS folder. This is most likely `/data/Message`.
+  * `Filename`: The name the file should be given after sending. This defaults to the name of your current project file.
+
+After that you simply click the `Send` button and the file will be transmitted.
