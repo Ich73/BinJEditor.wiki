@@ -24,7 +24,7 @@ Removing leading zeros: `2A` and `1F 58`.
 This gives the addresses of the two texts: `0x2a` and `0x1f58`.
 
 #### `<text>`
-The text can be encoded in any possible encoding: `ASCII`, `UTF-8` etc. But most games probably use another, not standardized, encoding. This is the reason why BinJ Editor uses custom decoding tables. More on them can be found in [Decoding Tables]().
+The text can be encoded in any possible encoding: `ASCII`, `UTF-8` etc. But most games probably use another, not standardized, encoding. This is the reason why BinJ Editor uses custom decoding tables. More on them can be found in [Decoding Tables](https://github.com/Ich73/BinJEditor/wiki/Decoding-Tables).
 
 #### `[SEP]`
 This is the separator token used to tell individual texts appart. It can be one or multiple bytes long. You most likely want to use `E3 1B`.
