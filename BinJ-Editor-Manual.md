@@ -37,6 +37,7 @@ BinJ Editor can handle three different types of files:
 
 You can edit the translation by entering either text into the last column or byte values into the second to last column.  
 You can copy all texts by using `Ctrl+C`, paste texts by using `Ctrl+V`, cut texts by using `Ctrl+X` and clear cells by using `Delete`.  
+If you double click any original bytes or original text cell where no translation is given the original is copied.  
 The rows of the table can be sorted by column by clicking the column headers. Sorting bytes is helpful to sort texts by length.  
 The data can be filtered by entering text into the `Filter` text field.  
   
