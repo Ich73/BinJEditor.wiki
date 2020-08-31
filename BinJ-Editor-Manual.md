@@ -47,7 +47,7 @@ _Note:_ You may notice things like `[#0B]` in the text. Those are special values
 # FTP Client
 ![FTP Client](https://user-images.githubusercontent.com/44297391/91468919-f74b5500-e892-11ea-8c2d-5d046eb6ac81.png)
 
-You can use [Luma](https://github.com/LumaTeam/Luma3DS) to patch any 3DS game without the need of installing a patched `.cia` file. This option opens a dialog to directly send the current file to the 3DS using FTP. For this to work your 3DS needs a FTP Server application, for example [FTPD](https://github.com/mtheall/), and your 3DS and your PC need to be connected to the same network.  
+You can use [Luma](https://github.com/LumaTeam/Luma3DS) to patch any 3DS game without the need of installing a patched `.cia` file. This option opens a dialog to directly send the current file to the 3DS using FTP. For this to work your 3DS needs a FTP Server application, for example [FTPD](https://github.com/mtheall/ftpd), and your 3DS and your PC need to be connected to the same network.  
   
 You have to specify the following settings:
   * `3DS IP`: The local IP address of your 3DS. FTPD displays it on the top screen (e.g. **[192.168.1.1]**:5000).
