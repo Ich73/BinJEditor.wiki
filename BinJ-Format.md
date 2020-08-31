@@ -19,7 +19,7 @@ This block contains pointers that hold the address of the texts. Each pointer is
 _Example_:  
 `<pointer> = 2A 00 00 00 58 1F 00 00`  
 The pointer consists of eight bytes so there are two pointers: `2A 00 00 00` and `58 1F 00 00`.  
-Converting little endian to big endian (the 'normal way'): `00 00 00 2A` and `00 00 1F 58`.
+Converting little endian to big endian (the 'normal way'): `00 00 00 2A` and `00 00 1F 58`.  
 Removing leading zeros: `2A` and `1F 58`.  
 This gives the addresses of the two texts: `0x2a` and `0x1f58`.
 
