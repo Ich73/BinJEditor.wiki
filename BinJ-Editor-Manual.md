@@ -31,6 +31,7 @@ BinJ Editor can handle three different types of files:
 
 **Help**
   * `About BinJ Editor...`: Shows an about dialog containing the link to this repository.
+  * `Check for Updates...`: Checks this repository for new releases of the software.
 
 ## Editing
 ![Editing](https://user-images.githubusercontent.com/44297391/91470390-f1567380-e894-11ea-8e6a-8cb9770e5792.png)
