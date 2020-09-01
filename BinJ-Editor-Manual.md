@@ -1,10 +1,10 @@
-# General
+## General
 BinJ Editor can handle three different types of files:
   * `.binJ`: These files contain multiple texts and can be directly read by the 3DS games.
   * `.savJ`: These are project files used by BinJ Editor. They contain the original texts, the edited texts, the decoding table that is needed to understand the binary data and additional information about the original file.
   * `.patJ`: These files contina only information about the edited texts and can be used to share translations without distributing the original data.
 
-# Menubar
+## Menubar
 ![Menubar](https://user-images.githubusercontent.com/44297391/91468747-b5221380-e892-11ea-9f4a-e6f2b3d5bb61.png)
 
 **File**
@@ -32,7 +32,7 @@ BinJ Editor can handle three different types of files:
 **Help**
   * `About BinJ Editor...`: Shows an about dialog containing the link to this repository.
 
-# Editing
+## Editing
 ![Editing](https://user-images.githubusercontent.com/44297391/91470390-f1567380-e894-11ea-8e6a-8cb9770e5792.png)
 
 You can edit the translation by entering either text into the last column or byte values into the second to last column.  
@@ -44,7 +44,7 @@ The data can be filtered by entering text into the `Filter` text field.
 _Note:_ You may notice things like `[#0B]` in the text. Those are special values used to include the player's name etc. in texts. It is recommended to always include the same special characters in the translation as found in the original texts. More information on Special Symbols can be found in [Decoding Tables](https://github.com/Ich73/BinJEditor/wiki/Decoding-Tables).
 
 
-# FTP Client
+## FTP Client
 ![FTP Client](https://user-images.githubusercontent.com/44297391/91468919-f74b5500-e892-11ea-8c2d-5d046eb6ac81.png)
 
 You can use [Luma](https://github.com/LumaTeam/Luma3DS) to patch any 3DS game without the need of installing a patched `.cia` file. This option opens a dialog to directly send the current file to the 3DS using FTP. For this to work your 3DS needs a FTP Server application, for example [FTPD](https://github.com/mtheall/ftpd), and your 3DS and your PC need to be connected to the same network.  
