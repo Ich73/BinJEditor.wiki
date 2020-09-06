@@ -14,8 +14,8 @@ A decoding table is a simple `.txt` text file. Every line defines how to convert
 
 | Format | Description | Examples |
 | --- | --- | --- |
-| `<bytes>;<char>` | Decode every `<bytes>` with the character `<char>`. <br> The bytes are given as a hex value. | `0D;A`, `46;È`, `E01B;ジ`, `E11F;⇒` |
-| `<bytes>;(<char>)` | Only use this conversion when _reading_ bytes to text, not the other way around. <br> This should be used for duplicate encodings of the same character. | `DE;(1)`, `E04E;(=)` |
-| `<bytes>;[<name>]` | The character is a special symbol. <br> The text can be any arbitrary name for the character. | `E20D;[SlimeSymbol]` |
+| `<bytes>;<char>` | Decode every `<bytes>` with the character `<char>`. <br> The bytes are given as a hex value. | `0D;A`<br>`46;È`<br>`E01B;ジ`<br>`E11F;⇒` |
+| `<bytes>;(<char>)` | Only use this conversion when _reading_ bytes to text, not the other way around. <br> This should be used for duplicate encodings of the same character. | `DE;(1)`<br>`E04E;(=)` |
+| `<bytes>;[<name>]` | The character is a special symbol. <br> The text can be any arbitrary name for the character. | `E315;[LF]`<br>`E20D;[SlimeSymbol]`<br>`E308;[#08]` |
 | `#<comment>` | The line is a comment and is not processed by the parser. | `# a-z` |
 | ` ` | Blank lines are possible as well. | ` ` | 
