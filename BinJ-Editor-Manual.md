@@ -53,8 +53,8 @@ You can use [Luma](https://github.com/LumaTeam/Luma3DS) to patch any 3DS game wi
 You have to specify the following settings:
   * `3DS IP`: The local IP address of your 3DS. FTPD displays it on the top screen (e.g. **[192.168.1.1]**:5000).
   * `Port`: The port the FTP Server is listening. FTPD displays it on the top screen (e.g. [192.168.1.1]:**5000**).
-  * `User`: The registered username. In FTPD you can configure this in the settings by opening the Menu (Y) and selecting Settings.
-  * `Password`: The registered password. This value can be configured the same way as the username can.
+  * `User`: The registered username. In FTPD you can configure this in the settings by opening the Menu (Y) and selecting Settings. (This can be left blank to connect unauthorized.)
+  * `Password`: The registered password. This value can be configured the same way as the username can. (This can be left blank to connect unauthorized.)
   * `Title ID`: The ID of the game you want to patch.
   * `Directory`: The directory where the file you want to send is located inside the RomFS folder. This is most likely `/data/Message`.
   * `Filename`: The name the file should be given after sending. This defaults to the name of your current project file.
