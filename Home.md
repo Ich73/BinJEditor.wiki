@@ -1,4 +1,4 @@
-BinJ Editor lets you import, edit, save, share and export translations for games using the `.binJ` and `.e` format to store messages.  
+BinJ Editor lets you import, edit, save, share and export translations for games using the `.binJ` and `.e` formats to store messages.  
 Those games include _Dragon Quest Monsters: Terry's Wonderland 3D_ and _Dragon Quest Monsters 2: Cobi and Tara's Marvelous Mysterious Key_.  
   
 More information about using the program can be found in the [Manual](https://github.com/Ich73/BinJEditor/wiki/BinJ-Editor-Manual).  
