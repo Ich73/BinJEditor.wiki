@@ -19,10 +19,12 @@ BinJ Editor can handle six different types of files:
   * `Decoding Table`: Change the decoding table to use for interpreting the binary data. More information about [Decoding Tables](https://github.com/Ich73/BinJEditor/wiki/Decoding-Tables).
 
 **View**
-  * `Hide empty texts`: Some `.binJ` and `.e` files contain texts with no data. This option can be used to show/hide them.
+  * `Hide Empty Texts`: Some `.binJ` and `.e` files contain texts with no data. This option can be used to show/hide them.
+  * `Scale Rows to Contents`: When enabled the height of all rows is automatically set to fit the content.
 
 **Tools**
-  * `Send via FTP`: You can use [Luma](https://github.com/LumaTeam/Luma3DS) to patch any 3DS game without the need of installing a patched `.cia` file. This option opens a dialog to directly send the current file to the 3DS using FTP. More information about this option can be found [below](#ftp-client).
+  * `Send via FTP...`: You can use [Luma](https://github.com/LumaTeam/Luma3DS) to patch any 3DS game without the need of installing a patched `.cia` file. This option opens a dialog to directly send the current file to the 3DS using FTP. More information about this option can be found [below](#ftp-client).
+  * `Search in Files...`: This option opens a dialog to search all files in a given directory for a specified text. More information about this option can be found [below](#search-dialog).
 
 **Settings**
   * `Language`: This lets you change the language of the program.
@@ -59,3 +61,17 @@ You have to specify the following settings:
   * `Filename`: The name the file should be given after sending. This defaults to the name of your current file.
 
 After that you simply click the `Send` button and the file will be transmitted.
+
+
+## Search Dialog
+![Search Dialog](https://user-images.githubusercontent.com/44297391/96344030-5c087c00-109a-11eb-9f66-37f79e5546f6.png)
+
+This option opens a dialog to search all files in a given directory for a specified text. It can search all files listed [above](#general).  
+  
+You have to specify the following settings:
+  * `Search for`: The string you want to search for. If you enable `Regex` you can enter a Regular Expression.
+  * `Directory`: The directory (including sub-directories) you want to search. By clicking `...` you can choose a directory using a file dialog.
+  * `Files`: The file types you want to search.
+  * `Table`: The decoding table to use when reading the files. Note that when searching save files the decoding table stored in the save is being ignored. More information about [Decoding Tables](https://github.com/Ich73/BinJEditor/wiki/Decoding-Tables).
+
+After that you simply click the `Search` button to start the search. You can click `Cancel` anytime to stop the search.
