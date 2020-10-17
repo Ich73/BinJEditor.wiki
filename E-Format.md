@@ -36,7 +36,7 @@ The `<length>` of a script is the total amount of bytes the whole script takes (
 The `<code>` of a script depends on its `<type>`.  
   
 **Text Scripts**  
-Any script with a `<type>` of `0x43`, `0x44`, `0x84` or `0x85` is a text script.  
+Any script with a `<type>` of `0x43`, `0x44`, `0x59`, `0x5A`, `0x84` or `0x85` is a text script.  
 The `<code>` of a text script is structured as follows.
 ||||
 |---|---|---|
@@ -109,7 +109,7 @@ _Example by [Frank Colmines](https://github.com/Colmines92)._
      Now, that all the script data is filled, add it to the array.
 
 Note:
-     Scripts with scriptType equal to 0x43, 0x44, 0x84 and 0x85 are text scripts.
+     Scripts with scriptType equal to 0x43, 0x44, 0x59, 0x5A, 0x84 and 0x85 are text scripts.
      We can add its code to e.g. a list. We will need to process it with a decoding table to display
      the bytes as actual readable text. 0xE31B is the separator token, so when this token is reached
      we don't process the 0xE31B nor the bytes that could lie beyond (usually zeros). When we edit
