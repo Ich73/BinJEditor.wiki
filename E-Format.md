@@ -62,6 +62,7 @@ The `<data>` is arbitrary binary code data.
 This section contains some things you should know when writing your own `.e` parser.
   * There may be multiple pointers holding the same address.
   * Some texts may not be terminated with the `[SEP]` token and `<ZeroPadding>`.
+  * Some texts may contain the `[SEP]` token more than once.
 
 
 ## Algorithm Example
