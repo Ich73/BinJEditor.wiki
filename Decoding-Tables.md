@@ -32,7 +32,7 @@ A decoding table is a simple `.txt` text file. Every line defines how to convert
 | `[Grey]`<br>`[Yellow]`<br>`[Red]`<br>`[Green]`<br>`[Brown]`<br>`[Blue]`<br>`[Pink]` | indicates the start of a colored text |
 | `[Color]` | indicates the end of a colored text |
 | `[CENTERED]` | centers the current line horizontally |
-| `[GIRL]`<br>`[BOY]` | used to put dialogs for Cobi or Tara in the same line |
+| `[GIRL]`<br>`[BOY]` | used to define different texts for playing as a girl or boy |
 
 ### Icon Codes
 | Special Symbol | Description |
