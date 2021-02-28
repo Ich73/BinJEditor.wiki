@@ -10,6 +10,7 @@ BinJ Editor can handle six different types of files:
 **File**
   * `Open...`: Open a `.savJ` or `.savE` project file.
   * `Save...` and `Save As...`: Save the current project to a `.savJ` or `.savE` file.
+  * `Close`: Close the current file.
   * `Import...`: Read the data from a `.binJ` or `.e` file.
   * `Export...`: Save the current project to a `.binJ` or `.e` file. This saves the edited texts where given, the original texts otherwise.
   * `Apply Patch...`: Use the data from a `.patJ` or `.binJ` resp. `.patE` or `.e` file to override the current edited texts.
@@ -17,6 +18,7 @@ BinJ Editor can handle six different types of files:
 
 **Edit**
   * `Decoding Table`: Change the decoding table to use for interpreting the binary data. More information about [Decoding Tables](https://github.com/Ich73/BinJEditor/wiki/Decoding-Tables).
+  * `Go to Line...`: Opens a dialog where you can enter a line number to switch to.
 
 **View**
   * `Hide Empty Texts`: Some `.binJ` and `.e` files contain texts with no data. This option can be used to show/hide them.
@@ -65,7 +67,7 @@ After that you simply click the `Send` button and the file will be transmitted.
 
 
 ## Search Dialog
-![Search Dialog](https://user-images.githubusercontent.com/44297391/96344030-5c087c00-109a-11eb-9f66-37f79e5546f6.png)
+![Search Dialog](https://user-images.githubusercontent.com/44297391/109419513-22dc0300-79ce-11eb-93cb-ce7be96f57bb.png)
 
 This option opens a dialog to search all files in a given directory for a specified text. It can search all files listed [above](#general).  
   
