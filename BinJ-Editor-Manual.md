@@ -9,7 +9,7 @@ BinJ Editor can handle six different types of files:
 
 **File**
   * `Open...`: Open a `.savJ` or `.savE` project file.
-  * `Save...` and `Save As...`: Save the current project to a `.savJ` or `.savE` file.
+  * `Save` and `Save As...`: Save the current project to a `.savJ` or `.savE` file.
   * `Close`: Close the current file.
   * `Import...`: Read the data from a `.binJ` or `.e` file.
   * `Export...`: Save the current project to a `.binJ` or `.e` file. This saves the edited texts where given, the original texts otherwise.
@@ -23,6 +23,8 @@ BinJ Editor can handle six different types of files:
 **View**
   * `Hide Empty Texts`: Some `.binJ` and `.e` files contain texts with no data. This option can be used to show/hide them.
   * `Scale Rows to Contents`: When enabled the height of all rows is automatically set to fit the content.
+  * `Alternating Colors`: When enabled every other row is colored differently.
+  * `Expert Mode`: When enabled two columns for original bytes and edited bytes are shown, when disabled only original and edited text are shown.
 
 **Tools**
   * `Send via FTP...`: You can use [Luma](https://github.com/LumaTeam/Luma3DS) to patch any 3DS game without the need of installing a patched `.cia` file. This option opens a dialog to directly send the current file to the 3DS using FTP. More information about this option can be found [below](#ftp-client).
@@ -37,20 +39,20 @@ BinJ Editor can handle six different types of files:
   * `Check for Updates...`: Checks this repository for new releases of the software.
 
 ## Editing
-![Editing](https://user-images.githubusercontent.com/44297391/91470390-f1567380-e894-11ea-8e6a-8cb9770e5792.png)
+![Editing](https://user-images.githubusercontent.com/44297391/115964655-cf95b500-a525-11eb-9cb1-2927d1f42cd8.png)
 
-You can edit the translation by entering either text into the last column or byte values into the second to last column.  
+You can edit the translation by entering either text into the last column or, if expert mode is enabled, byte values into the second to last column.  
 You can copy texts by using `Ctrl+C`, paste texts by using `Ctrl+V`, cut texts by using `Ctrl+X` and clear cells by using `Delete`. You can even copy and paste multiple rows of text at the same time and copy text to or from spreadsheets.  
 If you double click any original bytes or original text cell where no translation is given the original is copied.  
 The rows of the table can be sorted by column by clicking the column headers. Sorting bytes is helpful to sort texts by length.  
-The data can be filtered by entering text into the `Filter` text field.  
+The data can be filtered by entering text into the `Filter` text field which supports wildcard matching using `*`.  
 You can move to the next non-translated row by holding `Shift` and pressing `Enter`.  
   
 _Note:_ You may notice things like `[LF]` or `[#0B]` in the text. Those are special values used to include special symbols or variables like the player's name in texts. `[LF]` is used to start a new line of text. It is recommended to always include the same special characters in the translation as found in the original texts. More information on Special Symbols can be found in [Decoding Tables](https://github.com/Ich73/BinJEditor/wiki/Decoding-Tables#special-symbols).
 
 
 ## FTP Client
-![FTP Client](https://user-images.githubusercontent.com/44297391/91468919-f74b5500-e892-11ea-8c2d-5d046eb6ac81.png)
+![FTP Client](https://user-images.githubusercontent.com/44297391/115964638-ba208b00-a525-11eb-9d57-8f21612a3722.png)
 
 You can use [Luma](https://github.com/LumaTeam/Luma3DS) to patch any 3DS game without the need of installing a patched `.cia` file. This option opens a dialog to directly send the current file to the 3DS using FTP. For this to work your 3DS needs a FTP Server application, for example [FTPD](https://github.com/mtheall/ftpd), and your 3DS and your PC need to be connected to the same network.  
   
@@ -67,14 +69,16 @@ After that you simply click the `Send` button and the file will be transmitted.
 
 
 ## Search Dialog
-![Search Dialog](https://user-images.githubusercontent.com/44297391/109419513-22dc0300-79ce-11eb-93cb-ce7be96f57bb.png)
+![Search Dialog](https://user-images.githubusercontent.com/44297391/115964649-c86ea700-a525-11eb-9a02-eeca061cb549.png)
 
 This option opens a dialog to search all files in a given directory for a specified text. It can search all files listed [above](#general).  
   
 You have to specify the following settings:
-  * `Search for`: The string you want to search for. If you enable `Regex` you can enter a Regular Expression.
+  * `Search for`: The string you want to search for. If you enable `Regex` you can enter a Regular Expression which by default is case-sensitive, if you disable that option you can enter a case-insensitive search string with wildcard matching using `*`.
   * `Directory`: The directory (including sub-directories) you want to search. By clicking `...` you can choose a directory using a file dialog.
+  * `Filter`: An additional filter for file names that supports wildcard matching using `*`.
   * `Files`: The file types you want to search.
   * `Table`: The decoding table to use when reading the files. Note that when searching save files the decoding table stored in the save is being ignored. More information about [Decoding Tables](https://github.com/Ich73/BinJEditor/wiki/Decoding-Tables).
 
-After that you simply click the `Search` button to start the search. You can click `Cancel` anytime to stop the search.
+After that you simply click the `Search` button to start the search. You can click `Cancel` anytime to stop the search.  
+You can then jump to a search result by double clicking it which will open the file and go to the given line.
