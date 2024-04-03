@@ -48,7 +48,8 @@ The rows of the table can be sorted by column by clicking the column headers. So
 The data can be filtered by entering text into the `Filter` text field which supports wildcard matching using `*`.  
 You can move to the next non-translated row by holding `Shift` and pressing `Enter`.  
   
-_Note:_ You may notice things like `[LF]` or `[#0B]` in the text. Those are special values used to include special symbols or variables like the player's name in texts. `[LF]` is used to start a new line of text. It is recommended to always include the same special characters in the translation as found in the original texts. More information on Special Symbols can be found in [Decoding Tables](https://github.com/Ich73/BinJEditor/wiki/Decoding-Tables#special-symbols).
+> [!NOTE]
+> You may notice things like `[LF]` or `[#0B]` in the text. Those are special values used to include special symbols or variables like the player's name in texts. `[LF]` is used to start a new line of text. It is recommended to always include the same special characters in the translation as found in the original texts. More information on Special Symbols can be found in [Decoding Tables](https://github.com/Ich73/BinJEditor/wiki/Decoding-Tables#special-symbols).
 
 
 ## FTP Client
